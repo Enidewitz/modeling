@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+statsmodels>=0.14
+linearmodels>=5.4
+openpyxl>=3.1
