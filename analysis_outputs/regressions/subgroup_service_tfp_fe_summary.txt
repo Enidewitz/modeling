@@ -1,0 +1,37 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:              TFP全要素生产率   R-squared:                        0.0028
+Estimator:                   PanelOLS   R-squared (Between):             -0.0067
+No. Observations:                4847   R-squared (Within):               0.0015
+Date:                Thu, Apr 23 2026   R-squared (Overall):             -0.0054
+Time:                        12:42:01   Log-likelihood                -1.022e+05
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      1.9651
+Entities:                         606   P-value                           0.0671
+Avg Obs:                       7.9983   Distribution:                  F(6,4222)
+Min Obs:                       1.0000                                           
+Max Obs:                       14.000   F-statistic (robust):             0.8757
+                                        P-value                           0.5118
+Time periods:                      14   Distribution:                  F(6,4222)
+Avg Obs:                       346.21                                           
+Min Obs:                       211.00                                           
+Max Obs:                       433.00                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const       4.095e+08   2.08e+08     1.9686     0.0491   1.685e+06   8.172e+08
+数字化转型指数    -1.907e+05  1.148e+06    -0.1661     0.8681  -2.441e+06    2.06e+06
+ln_labor   -1.537e+07  1.548e+07    -0.9931     0.3207  -4.572e+07   1.498e+07
+ln_capital  -1.09e+07  1.296e+07    -0.8410     0.4004   -3.63e+07   1.451e+07
+股权性质编码_2.0 -8.034e+07  5.435e+07    -1.4782     0.1394  -1.869e+08   2.621e+07
+股权性质编码_3.0 -2.241e+07  3.198e+07    -0.7007     0.4835   -8.51e+07   4.028e+07
+股权性质编码_4.0  -4.73e+07  3.304e+07    -1.4316     0.1523  -1.121e+08   1.748e+07
+==============================================================================
+
+F-test for Poolability: 2.1324
+P-value: 0.0000
+Distribution: F(618,4222)
+
+Included effects: Entity, Time
